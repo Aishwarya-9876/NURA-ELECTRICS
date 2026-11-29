@@ -1,0 +1,13 @@
+{
+  "name": "unreliable-letters",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN client for the Unreliable Letters take-home",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "solve:test": "npm run solve:test --prefix backend",
+    "solve:submit": "npm run solve:submit --prefix backend"
+  }
+}
